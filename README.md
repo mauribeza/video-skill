@@ -12,6 +12,9 @@ Step-by-step tutorials, product updates ("What's New") and client demos, with an
 
 [**Download the skill (.zip)**](https://github.com/mauribeza/video-skill/raw/main/skill-video.zip) · [Read SKILL.md](skill-video/SKILL.md) · [See the example](#-included-example-taskflow)
 
+> 🌍 **New: the Multilingual Edition is out.** One video, any language, in a single interactive file.
+> [**Get it on Agensi →**](https://www.agensi.io/skills/screen-recording-to-branded-product-video)
+
 </div>
 
 ---
@@ -23,6 +26,7 @@ Step-by-step tutorials, product updates ("What's New") and client demos, with an
 - [Requirements](#-requirements)
 - [How to use it](#-how-to-use-it)
 - [Prompt examples](#-prompt-examples)
+- [Multilingual Edition](#-multilingual-edition)
 - [How it works](#-how-it-works)
 - [Included example: Taskflow](#-included-example-taskflow)
 - [Repository structure](#-repository-structure)
@@ -152,6 +156,26 @@ Fix only that step and rejoin the video.
 
 ---
 
+## 🌍 Multilingual Edition
+
+Your clients don't all speak the same language, and recording the same tutorial five times isn't an option. The **Multilingual Edition** of skill-video takes one screen recording and turns it into a video your viewers can watch in **their own language**, with a native voice-over, translated on-screen text and subtitles.
+
+| | |
+|---|---|
+| 🗣️ **Any language** | Tested with 14 languages, including English, Spanish, Portuguese, French, German, Japanese, Chinese, Hindi and Greek. Each one gets its own voice, text and subtitles. |
+| 🎛️ **One interactive file** | No more one video per language. Viewers switch language mid-video and keep watching from the same second. |
+| ⭐ **Smart language picker** | 3 featured languages as buttons, the rest in a menu. The languages each viewer picks move into their buttons and stay there next time. |
+| 🔤 **Every writing system** | Latin, Cyrillic, Greek, Japanese, Chinese and Devanagari fonts, with the same layout in every language. |
+| 🎞️ **Multitrack MP4** | One audio track and one subtitle track per language, for VLC, QuickTime or any player. |
+| 🔗 **Share by link** | Open `?lang=fr` and the video starts in French. |
+| 🎙️ **Optional premium voices** | Open-source voices by default, with ElevenLabs available if you want an even more natural sound. |
+
+Add a language later without re-rendering the video: only the new voice and subtitles are generated.
+
+**[Get the Multilingual Edition on Agensi →](https://www.agensi.io/skills/screen-recording-to-branded-product-video)**
+
+---
+
 ## ⚙️ How it works
 
 ```mermaid
@@ -258,7 +282,7 @@ video-skill/
 ## ❓ FAQ
 
 **Can I make videos in Spanish or other languages?**
-Yes. Tell Claude the video language; it picks a Kokoro voice for that language and confirms it with you before generating everything.
+Yes. Tell Claude the video language; it picks a Kokoro voice for that language and confirms it with you before generating everything. To present **one video in several languages** that viewers switch between, use the [Multilingual Edition](https://www.agensi.io/skills/screen-recording-to-branded-product-video).
 
 **What if I don't have my brand details at hand?**
 Share your Figma link or website and Claude pulls the logo, primary color and font from there. If it can't find them, it asks you. It never uses third-party logos.
